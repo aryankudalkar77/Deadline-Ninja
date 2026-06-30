@@ -1,0 +1,10 @@
+{
+  "name": "Deadline Ninja — Focus Arena",
+  "description": "An action-packed task and focus manager styled with red-and-black aesthetics. Includes an AI-powered aggressive task slice breakdown, voice-controlled focus timer, daily quests, XP ranks, and streaks.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
