@@ -19,8 +19,7 @@ RUN npm run build
 # Remove development dependencies to keep the image small
 RUN npm prune --production
 
-# Expose port (Cloud Run sets PORT env variable automatically)
-EXPOSE 3000
+
 
 # Start the application
 CMD ["npm", "start"]
